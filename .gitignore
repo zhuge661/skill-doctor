@@ -1,0 +1,14 @@
+.env*
+__pycache__/
+*.pyc
+.venv/
+*.sqlite*
+*.jsonl
+inventory.json
+review.json
+usage.json
+catalog.json
+*.pdf
+*.zip
+output/
+backups/

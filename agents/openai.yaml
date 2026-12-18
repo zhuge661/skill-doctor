@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Doctor · 健康与使用体检"
+  short_description: "按主力模型诊断当前技能的独有价值、冗余指令和真实使用情况"
+  default_prompt: "用 $skill-doctor 只读体检我的可用 Skill，结合最近 30 天使用情况生成两份 PDF，主动说明优先要改什么、为什么和怎么改。"
